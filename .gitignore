@@ -1,0 +1,41 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# Virtual environment
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# Jupyter / Streamlit cache
+.ipynb_checkpoints
+.streamlit/
+
+# --------------------
+# Project-specific
+# --------------------
+# Local database
+store.db
+
+# Credentials and configs
+*.env
+config.json
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# OS files
+ehthumbs.db
+desktop.ini
